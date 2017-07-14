@@ -10,7 +10,7 @@ In the _settings_ module, change the `WIDTH` value to `480` and the `HEIGHT` val
 Staying in the _settings_ module, change the `FPS` value to `60`. This will improve the quality of movement by making it less _juddery_.  
   
 ## Step 3 - create the _sprites_ module
-_Add_ a new python file, call it _sprites_.  Make sure you import _pygame_ and all access to _settings_ attributes.
+_Add_ a new python file, call it _sprites_.  Make sure you import _pygame_ and allow access to _settings_ attributes.
     
 ```
 import [module name]
